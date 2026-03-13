@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>子網路計算器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌿 IP 子網路計算器</h1>
+
+<div class="inputBox">
+<label>IP 位址</label>
+<input type="text" id="ip" placeholder="例如 192.168.1.10">
+</div>
+
+<div class="inputBox">
+<label>首碼 (CIDR)</label>
+<input type="number" id="cidr" placeholder="例如 24">
+</div>
+
+<div class="inputBox">
+<label>或 子網路遮罩</label>
+<input type="text" id="mask" placeholder="例如 255.255.255.0">
+</div>
+
+<button onclick="calculate()">開始計算</button>
+
+<div class="result">
+
+<p>子網路遮罩： <span id="resultMask"></span></p>
+<p>網段名稱： <span id="network"></span></p>
+<p>廣播位置： <span id="broadcast"></span></p>
+<p>IP網段範圍： <span id="range"></span></p>
+<p>可用IP範圍： <span id="usable"></span></p>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
